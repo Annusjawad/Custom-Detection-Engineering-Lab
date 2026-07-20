@@ -2,7 +2,7 @@ import paramiko
 import time
 
 # Target router configuration
-router_ip = "192.168.1.1"  # Update to your router's IP if different
+router_ip = "192.1.1.1"  # Update to your router's IP if different
 port = 22
 username = "root"
 fake_passwords = ["wrongpass1", "wrongpass2", "wrongpass3", "wrongpass4", "wrongpass5","wrongpass6", "wrongpass7", "wrongpass8", "wrongpass9", "wrongpass10"]
@@ -23,7 +23,6 @@ for i, pwd in enumerate(fake_passwords, start=1):
     finally:
         client.close()
         
-    # Brief pause between separate connection sockets to simulate script behavior
     time.sleep(1)
 
 print("[*] Simulation complete. Check your Wazuh logs for triggered alerts!")
